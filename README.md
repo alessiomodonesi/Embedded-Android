@@ -1,2 +1,2 @@
 # Embedded-Systems
-Esercizi di Programmazione di Sistemi Embedded
+Android programming exercises in Kotlin, covering activities, UI components, persistence, audio, and JNI.
